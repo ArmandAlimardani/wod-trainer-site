@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" dir="ltr" class="no-js">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -7,8 +7,8 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Privacy — WOD Trainer</title>
   <meta name="description" content="Draft WOD Trainer privacy policy: data on your phone, optional AI coaching, service providers, retention and deletion.">
-  <meta name="theme-color" content="#0A0B0D">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#F3F3F1">
+  <meta name="color-scheme" content="light">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="WOD Trainer">
   <meta property="og:title" content="Privacy — WOD Trainer">
@@ -22,33 +22,32 @@
   <link rel="alternate" hreflang="x-default" href="https://wodtrainer.app/">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-  <link rel="preload" href="../assets/fonts/archivo-800-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/styles.css?v=de17cd5624">
-  <script src="../assets/site.js?v=b8a23eb370" defer></script>
+  <link rel="preload" href="../assets/fonts/archivo-wide.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/archivo-tall.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/archivo-medium.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/styles.css?v=94b481f056">
+  <script src="../assets/site.js?v=1a480a7eab" defer></script>
 </head>
-<body>
+<body class="page-privacy">
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="brand" href="index.html" aria-label="WOD Trainer, home"><svg class="brand-emblem" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24.86 7.52A16.5 16.5 0 1 1 9.30 16.51" fill="none" stroke="currentColor" stroke-width="5.2" stroke-linecap="round"/><circle cx="24" cy="24" r="6" fill="currentColor"/></svg><span class="wordmark "><span>WOD</span> <span class="accent">TRAINER</span></span></a>
-      <nav class="site-nav" aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="features.html">Features</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="privacy.html" aria-current="page">Privacy</a></li><li><a href="support.html">Support</a></li></ul></nav>
-      <div class="header-actions">
-        <div class="lang-switch" role="group" aria-label="Language"><a href="../fr/confidentialite.html" hreflang="fr" lang="fr" title="Français">FR<span class="sr-only"> — Français</span></a><span aria-hidden="true" class="lang-sep">/</span><span class="lang-current" aria-current="true" lang="en" title="English">EN</span></div>
-        <a class="btn btn-primary btn-small header-cta" href="support.html#beta">Request an invitation</a>
-      </div>
+      <a class="brand" href="index.html" aria-label="WOD Trainer, home"><svg class="brand-emblem" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24.86 7.52A16.5 16.5 0 1 1 9.30 16.51" fill="none" stroke="currentColor" stroke-width="5.2" stroke-linecap="round"/><circle cx="24" cy="24" r="6" fill="currentColor"/></svg><span class="wordmark">WOD TRAINER</span></a>
+      <nav class="site-nav" aria-label="Main navigation"><ul><li><a href="features.html">Features</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="support.html">Support</a></li></ul></nav>
+      <div class="lang-switch" role="group" aria-label="Language"><a href="../fr/confidentialite.html" hreflang="fr" lang="fr" title="Français">FR<span class="sr-only"> — Français</span></a><span class="lang-current" aria-current="true" lang="en" title="English">EN</span></div>
+      <a class="button button-quiet header-cta" href="support.html#beta">Request an invitation</a>
     </div>
   </header>
   <main id="main" tabindex="-1">
 
 <header class="page-head">
-  <div class="wrap reveal">
-    <p class="eyebrow">Privacy</p>
+  <div class="wrap">
     <h1>Privacy Policy</h1>
     <p class="lead">Effective 19 December 2026.</p>
   </div>
 </header>
 
-<section class="band legal" aria-label="Privacy policy">
+<section class="part part-white legal" aria-label="Privacy policy">
   <div class="wrap narrow">
     <aside class="draft" role="note"><p class="draft-title">Draft — not legally validated</p><p>This text describes the processing present in the app’s beta version, checked against its code. Highlighted <span class="ph">[To complete]</span> items await a decision by the data controller or a lawyer. It must not be taken as final.</p></aside>
 
@@ -71,14 +70,14 @@
     </ul>
     <p><strong>Never sent</strong>: your full history, per-session ratings, your notes, the loads and results you logged, your sessions-per-week target, the dates and ids of your sessions, your display name.</p>
     <p><strong>What can be inferred</strong>: your sex, your equipment and your preferred duration are not sent as such, but they shape the generated session. A session review sends its loads (loads differ by sex at the same level), its movements (which reveal your equipment) and its duration.</p>
-    <p><strong>Recipients</strong>: our server function (Supabase) checks the request, then passes it to OpenAI, which returns a coaching decision. Every call asks OpenAI not to store the request (“store: false”); whatever OpenAI still keeps, for example for abuse monitoring, falls under its own terms (section 6). OpenAI receives neither your account id nor your e-mail address. The session itself is always built on your phone.</p>
+    <p><strong>Recipients</strong>: our server function (Supabase) checks the request, then passes it to OpenAI, which returns a coaching decision. Every call asks OpenAI not to store the request (“store: false”); whatever OpenAI still keeps, for example for abuse monitoring, falls under its own terms (section 6). OpenAI receives neither your account id nor your <span class="nowrap">e-mail</span> address. The session itself is always built on your phone.</p>
     <p><strong>What we keep</strong>: per account, day and request type, a request count and the number of tokens used, to cap usage and track cost; and daily totals without any id. No content (session, profile, history, typed text) is kept on our server. Technical logs record, per call, the operation, status, model, latency and token counts, never the content.</p>
 
     <h2 id="account">4. Account and sign-in (optional)</h2>
     <p>You can use the app as a guest. An account exists in two cases only:</p>
     <ul class="list">
-      <li><em>Anonymous account</em>: created with our provider Supabase on your first AI-coaching request. It holds no name, e-mail or phone number: a random id and session tokens.</li>
-      <li><em>Sign in with Apple or Google</em>, if you choose it: we receive an account id from that provider and, depending on the provider and your choices, your e-mail address and name. Apple lets you hide your e-mail address.</li>
+      <li><em>Anonymous account</em>: created with our provider Supabase on your first AI-coaching request. It holds no name, <span class="nowrap">e-mail</span> or phone number: a random id and session tokens.</li>
+      <li><em>Sign in with Apple or Google</em>, if you choose it: we receive an account id from that provider and, depending on the provider and your choices, your <span class="nowrap">e-mail</span> address and name. Apple lets you hide your <span class="nowrap">e-mail</span> address.</li>
     </ul>
     <p>Your training history stays on the phone even when you are signed in: WOD Trainer has no cloud backup. On the phone, the sign-in session is encrypted with a key kept in the iOS Keychain, tied to that device; if encryption is unavailable, it is kept unencrypted in the app’s storage. The key, which holds no data, may stay in the Keychain after an uninstall; “Delete my data” erases it.</p>
 
@@ -86,15 +85,15 @@
     <p>The app is available by subscription, after a free trial. Payments are processed by Apple (App Store): we never receive your card details. Your subscription status is managed by our provider RevenueCat, which receives a customer id (anonymous, or your WOD Trainer account id if you have one) and the App Store receipts and transactions. Each time it opens, the app contacts RevenueCat to check your subscription status, even without an account: RevenueCat then receives its SDK’s technical data, including the IP address. No training data is sent to it. The SDK collects device identifiers, the IP address, the country or region and the locale. This data is hosted in the United States (Amazon Web Services).</p>
 
     <h2 id="providers">6. Service providers and recipients</h2>
-    <div class="table-wrap" tabindex="0" role="region" aria-label="Recipients table"><table>
-      <thead><tr><th scope="col">Recipient</th><th scope="col">Role</th><th scope="col">What it receives</th></tr></thead>
-      <tbody>
-        <tr><td>Supabase</td><td>processor</td><td>account id, session tokens, and for an Apple or Google account, the e-mail address, name and identifiers the provider sends; AI-coaching requests in transit, usage counters, technical logs that may hold the requests’ IP address and user agent (1 day). Hosting: Supabase, in London (United Kingdom), a country the European Commission recognises as providing adequate data protection.</td></tr>
-        <tr><td>OpenAI</td><td>processor</td><td>the content of the requests described in section 3, only after your consent; processed in the United States; requests are not used to train OpenAI’s models and are kept for up to 30 days for abuse monitoring, unless the law requires otherwise.</td></tr>
-        <tr><td>RevenueCat</td><td>processor</td><td>customer id (anonymous or your account’s), receipts and transactions, its SDK’s technical data; see section 5.</td></tr>
-        <tr><td>Apple</td><td>independent controller</td><td>your purchases (App Store), your sign-in if you choose “Sign in with Apple”, TestFlight distribution. TestFlight also passes crash reports and the feedback you send (with its screenshots) to the developer through App Store Connect.</td></tr>
-        <tr><td>Google</td><td>independent controller</td><td>your sign-in, if you choose “Sign in with Google”.</td></tr>
-        <tr><td>GitHub</td><td>host of this site</td><td>see section 12.</td></tr>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Recipients table"><table role="table">
+      <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Recipient</th><th role="columnheader" scope="col">Role</th><th role="columnheader" scope="col">What it receives</th></tr></thead>
+      <tbody role="rowgroup">
+        <tr role="row"><td role="cell">Supabase</td><td role="cell">processor</td><td role="cell">account id, session tokens, and for an Apple or Google account, the <span class="nowrap">e-mail</span> address, name and identifiers the provider sends; AI-coaching requests in transit, usage counters, technical logs that may hold the requests’ IP address and user agent (1 day). Hosting: Supabase, in London (United Kingdom), a country the European Commission recognises as providing adequate data protection.</td></tr>
+        <tr role="row"><td role="cell">OpenAI</td><td role="cell">processor</td><td role="cell">the content of the requests described in section 3, only after your consent; processed in the United States; requests are not used to train OpenAI’s models and are kept for up to 30 days for abuse monitoring, unless the law requires otherwise.</td></tr>
+        <tr role="row"><td role="cell">RevenueCat</td><td role="cell">processor</td><td role="cell">customer id (anonymous or your account’s), receipts and transactions, its SDK’s technical data; see section 5.</td></tr>
+        <tr role="row"><td role="cell">Apple</td><td role="cell">independent controller</td><td role="cell">your purchases (App Store), your sign-in if you choose “Sign in with Apple”, TestFlight distribution. TestFlight also passes crash reports and the feedback you send (with its screenshots) to the developer through App Store Connect.</td></tr>
+        <tr role="row"><td role="cell">Google</td><td role="cell">independent controller</td><td role="cell">your sign-in, if you choose “Sign in with Google”.</td></tr>
+        <tr role="row"><td role="cell">GitHub</td><td role="cell">host of this site</td><td role="cell">see section 12.</td></tr>
       </tbody>
     </table></div>
     <p>Roles: <span class="ph" data-ph="ROLES">[To complete: role of each recipient, to be validated by a lawyer]</span>. Transfers outside the European Economic Area: <span class="ph" data-ph="TRANSFERS">[To complete: transfer mechanism outside the EEA, to be validated by a lawyer]</span>.</p>
@@ -103,13 +102,13 @@
     <p>It contains no advertising, analytics, cross-app tracking or crash-reporting tool (apart from TestFlight’s, section 6). It does not ask for the microphone (the microphone usage declaration is required by the timer’s audio library; the microphone is never used), contacts, location or health data. Sharing a session goes through the iOS share sheet: the text goes where you choose, and we do not receive it.</p>
 
     <h2 id="retention">8. Retention</h2>
-    <div class="table-wrap" tabindex="0" role="region" aria-label="Retention table"><table>
-      <thead><tr><th scope="col">Data</th><th scope="col">Kept</th></tr></thead>
-      <tbody>
-        <tr><td>Data on the phone</td><td>until “Delete my data” or uninstall</td></tr>
-        <tr><td>Account and usage counters</td><td>until the account is deleted; per-account usage counters: 90 days; anonymous account: deleted after 12 months without activity</td></tr>
-        <tr><td>RevenueCat customer</td><td>until the account is deleted, which also deletes the RevenueCat customer; hosted in the United States</td></tr>
-        <tr><td>Technical logs</td><td>1 day</td></tr>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Retention table"><table role="table">
+      <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Data</th><th role="columnheader" scope="col">Kept</th></tr></thead>
+      <tbody role="rowgroup">
+        <tr role="row"><td role="cell">Data on the phone</td><td role="cell">until “Delete my data” or uninstall</td></tr>
+        <tr role="row"><td role="cell">Account and usage counters</td><td role="cell">until the account is deleted; per-account usage counters: 90 days; anonymous account: deleted after 12 months without activity</td></tr>
+        <tr role="row"><td role="cell">RevenueCat customer</td><td role="cell">until the account is deleted, which also deletes the RevenueCat customer; hosted in the United States</td></tr>
+        <tr role="row"><td role="cell">Technical logs</td><td role="cell">1 day</td></tr>
       </tbody>
     </table></div>
 
@@ -147,16 +146,16 @@
   <footer class="site-footer">
     <div class="wrap footer-grid">
       <div>
-        <p class="footer-brand"><svg class="brand-emblem" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24.86 7.52A16.5 16.5 0 1 1 9.30 16.51" fill="none" stroke="currentColor" stroke-width="5.2" stroke-linecap="round"/><circle cx="24" cy="24" r="6" fill="currentColor"/></svg><span class="wordmark "><span>WOD</span> <span class="accent">TRAINER</span></span></p>
-        <p class="muted">CrossFit and HYROX sessions, on iPhone.</p>
-        <p class="footer-status"><span class="dot" aria-hidden="true"></span>Private beta on iPhone, through TestFlight. WOD Trainer is not available on the App Store yet.</p>
+        <p class="footer-brand"><svg class="brand-emblem" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24.86 7.52A16.5 16.5 0 1 1 9.30 16.51" fill="none" stroke="currentColor" stroke-width="5.2" stroke-linecap="round"/><circle cx="24" cy="24" r="6" fill="currentColor"/></svg><span class="wordmark">WOD TRAINER</span></p>
+        <p>CrossFit and HYROX sessions, on iPhone.</p>
+        <p>Private beta on iPhone, through TestFlight. WOD Trainer is not available on the App Store yet.</p>
       </div>
       <nav aria-label="Footer">
         <ul class="footer-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="features.html">Features</a></li>
           <li><a href="pricing.html">Pricing</a></li>
-          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="privacy.html" aria-current="page">Privacy</a></li>
           <li><a href="support.html">Support</a></li>
           <li><a href="privacy.html#legal-notice">Legal notice</a></li>
         </ul>
