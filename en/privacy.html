@@ -51,15 +51,15 @@
 
 <section class="part part-white legal" aria-label="Privacy policy">
   <div class="wrap narrow">
-    <aside class="draft" role="note"><p class="draft-title">Draft — not legally validated</p><p>This text describes the processing present in the app’s beta version, checked against its code. Highlighted <span class="ph">[To complete]</span> items await a decision by the data controller or a lawyer. It must not be taken as final.</p></aside>
+    <aside class="draft" role="note"><p class="draft-title">Draft — not legally validated</p><p>This text describes the processing present in the app, checked against its code. Highlighted <span class="ph">[To complete]</span> items await a decision by the data controller or a lawyer. It must not be taken as final.</p></aside>
 
     <h2 id="who">1. Who we are</h2>
     <p>WOD Trainer is published by Armand Alimardani, the data controller. Contact: <a href="mailto:wodcoach.app@gmail.com">wodcoach.app@gmail.com</a>. Data protection officer: none has been appointed, as our activity does not require one.</p>
-    <p>This policy covers the WOD Trainer iPhone app in its beta version distributed through TestFlight, and this site.</p>
+    <p>This policy covers the WOD Trainer app for iPhone and this site.</p>
 
     <h2 id="phone">2. What stays on your phone</h2>
     <p>Your training data stays on your phone, and the app works without an account or a connection. It stores there: your athlete profile (sex, level, equipment and, if you give them, a display name, main goal, sessions per week, preferred duration), your calibration, your training history (completed sessions, how hard and how enjoyable they felt, results, “What you did” and its notes), your favorite sessions, today’s prepared sessions and your preferences (weight unit, language, appearance, your AI-coaching choice).</p>
-    <p>We do not receive this data, except, if you turn on AI coaching, the summaries described in section 3. Sessions are generated on the phone. The timer works offline and records nothing on its own. This data is removed when you uninstall the app or use “Delete my data”. It is excluded from iCloud and computer backups (and, on Android, from Google backups), so it does not follow you to a new phone.</p>
+    <p>We do not receive this data, except, if you turn on AI coaching, the summaries described in section 3. Sessions are generated on the phone. The timer works offline and records nothing on its own. This data is removed when you uninstall the app or use “Delete my data”. On iPhone, it is part of your phone’s own backup, on iCloud or on a computer, if you make one: that is how it follows you to a new iPhone. That backup is yours: we have no access to it, and deleting your data in the app does not remove it from a backup already made. On Android, it is excluded from Google backups and does not follow you to a new phone.</p>
     <p>Your display name is only used on the app’s home screen: it is never sent.</p>
 
     <h2 id="ai">3. AI coaching (optional)</h2>
@@ -93,7 +93,7 @@
         <tr role="row"><td role="cell">Supabase</td><td role="cell">processor</td><td role="cell">account id, session tokens, and for an Apple or Google account, the <span class="nowrap">e-mail</span> address, name and identifiers the provider sends; AI-coaching requests in transit, usage counters, technical logs that may hold the requests’ IP address and user agent (1 day). Hosting: Supabase, in London (United Kingdom), a country the European Commission recognises as providing adequate data protection.</td></tr>
         <tr role="row"><td role="cell">OpenAI</td><td role="cell">processor</td><td role="cell">the content of the requests described in section 3, only after your consent; processed in the United States; requests are not used to train OpenAI’s models and are kept for up to 30 days for abuse monitoring, unless the law requires otherwise.</td></tr>
         <tr role="row"><td role="cell">RevenueCat</td><td role="cell">processor</td><td role="cell">customer id (anonymous or your account’s), receipts and transactions, its SDK’s technical data; see section 5.</td></tr>
-        <tr role="row"><td role="cell">Apple</td><td role="cell">independent controller</td><td role="cell">your purchases (App Store), your sign-in if you choose “Sign in with Apple”, TestFlight distribution. TestFlight also passes crash reports and the feedback you send (with its screenshots) to the developer through App Store Connect.</td></tr>
+        <tr role="row"><td role="cell">Apple</td><td role="cell">independent controller</td><td role="cell">your purchases (App Store), your sign-in if you choose “Sign in with Apple”, the app’s distribution. If you agreed, in your iPhone’s settings, to share analytics with app developers, Apple also passes us crash reports and usage statistics, through App Store Connect. With TestFlight, the test version, Apple passes us crash reports and the feedback you send (with its screenshots).</td></tr>
         <tr role="row"><td role="cell">Google</td><td role="cell">independent controller</td><td role="cell">your sign-in, if you choose “Sign in with Google”.</td></tr>
         <tr role="row"><td role="cell">GitHub</td><td role="cell">host of this site</td><td role="cell">see section 12.</td></tr>
       </tbody>
@@ -101,7 +101,7 @@
     <p>Roles: <span class="ph" data-ph="ROLES">[To complete: role of each recipient, to be validated by a lawyer]</span>. Transfers outside the European Economic Area: <span class="ph" data-ph="TRANSFERS">[To complete: transfer mechanism outside the EEA, to be validated by a lawyer]</span>.</p>
 
     <h2 id="absent">7. What the app does not do</h2>
-    <p>It contains no advertising, analytics, cross-app tracking or crash-reporting tool (apart from TestFlight’s, section 6). It does not ask for the microphone (the microphone usage declaration is required by the timer’s audio library; the microphone is never used), contacts, location or health data. Sharing a session goes through the iOS share sheet: the text or the picture goes where you choose, and we receive neither.</p>
+    <p>It contains no advertising, analytics, cross-app tracking or crash-reporting tool. What Apple passes us on its side is described in section 6. It does not ask for the microphone (the microphone usage declaration is required by the timer’s audio library; the microphone is never used), contacts, location or health data. Sharing a session goes through the iOS share sheet: the text or the picture goes where you choose, and we receive neither.</p>
 
     <h2 id="retention">8. Retention</h2>
     <div class="table-wrap" tabindex="0" role="region" aria-label="Retention table"><table role="table">
@@ -109,7 +109,7 @@
       <tbody role="rowgroup">
         <tr role="row"><td role="cell">Data on the phone</td><td role="cell">until “Delete my data” or uninstall</td></tr>
         <tr role="row"><td role="cell">Account and usage counters</td><td role="cell">until the account is deleted; per-account usage counters: 90 days; anonymous account: deleted after 12 months without activity</td></tr>
-        <tr role="row"><td role="cell">RevenueCat customer</td><td role="cell">until the account is deleted, which also deletes the RevenueCat customer; hosted in the United States</td></tr>
+        <tr role="row"><td role="cell">RevenueCat customer</td><td role="cell">with an account, until the account is deleted, which also deletes the RevenueCat customer; without one, for as long as RevenueCat keeps it; hosted in the United States</td></tr>
         <tr role="row"><td role="cell">Technical logs</td><td role="cell">1 day</td></tr>
       </tbody>
     </table></div>
@@ -120,7 +120,7 @@
       <li><em>Everything</em>: the RevenueCat customer linked to the account, then your account on our server (with its sign-in methods and usage counters), then all of the phone’s data. If a server step fails, nothing is erased and you can try again. For a “Sign in with Apple” account the app also removes Apple’s access; if it cannot, it tells you, and you can remove it in your iPhone Settings, under your Apple Account, Sign in with Apple.</li>
       <li><em>This phone only</em>: the phone’s data. The account stays on our server.</li>
     </ul>
-    <p>This choice appears only when an account exists; otherwise only the phone’s data is concerned. Deleting your data does not cancel an App Store subscription. If you can no longer reach the app, write to us: <a href="mailto:wodcoach.app@gmail.com">wodcoach.app@gmail.com</a>. Step-by-step instructions are on the <a href="support.html#deletion">Support</a> page.</p>
+    <p>If you have no account, both choices delete the same thing: the phone’s data. Deleting your data does not cancel an App Store subscription. If you can no longer reach the app, write to us: <a href="mailto:wodcoach.app@gmail.com">wodcoach.app@gmail.com</a>. Step-by-step instructions are on the <a href="support.html#deletion">Support</a> page.</p>
 
     <h2 id="rights">10. Your rights</h2>
     <p>Legal bases: <span class="ph" data-ph="LEGAL_BASIS">[To complete: legal bases, to be validated by a lawyer]</span>. You can ask for access to your data, its rectification or erasure, restriction of processing, object to it, and withdraw your consent at any time, by writing to <a href="mailto:wodcoach.app@gmail.com">wodcoach.app@gmail.com</a>. You can lodge a complaint with the French data protection authority (CNIL, www.cnil.fr) or the authority of the EU country where you live.</p>
