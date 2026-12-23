@@ -204,7 +204,7 @@ h3 {
   overflow-wrap: break-word;
 }
 
-/* The last figure of each `min()` keeps the longest word inside a phone, at any text size. */
+/* The last figure of each `min()` keeps the longest word inside a phone, at any text size, in the three languages ("entrenamiento"). */
 h1 {
   font-size: min(clamp(2.125rem, 1.1rem + 4.4vw, 4.75rem), 10vw);
   line-height: 1.04;
@@ -368,7 +368,7 @@ h3 {
 
 .brand,
 .footer-brand {
-  font-size: min(1.0625rem, 5.6vw);
+  font-size: min(1.0625rem, 5.4vw);
 }
 
 .wordmark {
@@ -446,6 +446,13 @@ h3 {
   color: var(--ink);
 }
 
+/* The narrowest phones, and enlarged text: the language being read steps aside, the two others stay beside the logo. */
+@media (max-width: 22.49em) {
+  .lang-switch .lang-current {
+    display: none;
+  }
+}
+
 .header-cta {
   display: none;
 }
@@ -462,7 +469,8 @@ h3 {
   }
 
   .header-row {
-    gap: 0 28px;
+    --gap: 28px;
+    gap: 0 var(--gap);
     padding-block: 14px;
   }
 
@@ -482,6 +490,17 @@ h3 {
     padding: 8px 20px;
     border-radius: 14px;
     font-size: 1rem;
+  }
+
+  /* The longest button (French) beside three languages: everything a little closer until the page has room for the usual gaps. */
+  @media (max-width: 67.49em) {
+    .header-row {
+      --gap: 18px;
+    }
+
+    .site-nav ul {
+      column-gap: 22px;
+    }
   }
 
   /* Home opens on the same button, larger: the header's one makes room for itself once that one has scrolled away, in the browsers that
@@ -505,7 +524,7 @@ h3 {
 @keyframes arrive {
   from {
     max-width: 0;
-    margin-left: -28px;
+    margin-left: calc(-1 * var(--gap));
     padding-inline: 0;
     border-width: 0;
     visibility: hidden;
@@ -630,7 +649,7 @@ h3 {
 
 /* Two messages side by side speak lower than one alone. */
 .two-even h2 {
-  font-size: min(clamp(1.75rem, 1rem + 2vw, 2.75rem), 10vw);
+  font-size: min(clamp(1.75rem, 1rem + 2vw, 2.75rem), 9.6vw);
 }
 
 @media (max-width: 56.24em) {
@@ -841,6 +860,10 @@ h3 {
   font-size: clamp(1.875rem, 9.4vw, 5rem);
 }
 
+:lang(es) .hero h1 {
+  font-size: clamp(2rem, 13.3vw, 6.3rem);
+}
+
 .hero-row {
   gap: 1.5rem;
   margin-block: 1.125rem 2.25rem;
@@ -877,6 +900,10 @@ h3 {
     font-size: min(5.2vw, 4.35rem);
   }
 
+  :lang(es) .hero h1 {
+    font-size: min(7.4vw, 6.2rem);
+  }
+
   .hero-row {
     grid-template-columns: minmax(0, 1fr) auto;
     align-items: center;
@@ -900,6 +927,11 @@ h3 {
     margin: 0;
     order: -1;
     text-align: right;
+  }
+
+  /* Its first sentence is a little longer than the French and the English ones, and stays on one line too. */
+  :lang(es) .status {
+    max-width: 18em;
   }
 }
 
@@ -1171,7 +1203,7 @@ h3 {
   margin-top: 1.75rem;
   color: #fff !important;
   font-family: var(--wide);
-  font-size: clamp(2rem, 9.4cqi, 4.25rem);
+  font-size: min(clamp(2rem, 9.4cqi, 4.25rem), 15cqi);
   letter-spacing: -0.03em;
   line-height: 1;
 }
@@ -1702,7 +1734,7 @@ body:not(.page-home) {
 .counted .figure {
   display: block;
   margin-bottom: 0.08em;
-  font-size: clamp(8rem, 26vw, 19rem);
+  font-size: min(clamp(8rem, 26vw, 19rem), 55vw);
 }
 
 .names {
@@ -1896,7 +1928,7 @@ body:not(.page-home) {
 /* Legal */
 .legal .narrow > h2 {
   margin-top: 3.5rem;
-  font-size: 1.375rem;
+  font-size: min(1.375rem, 10vw);
   line-height: 1.2;
 }
 
@@ -2083,7 +2115,7 @@ tbody tr:last-child td {
   font-size: 1rem;
 }
 
-/* A page in both languages stays on one line. */
+/* The two pages of a language stay on one line. */
 .chooser-legal span {
   display: inline-block;
   margin-inline: 0.75em;

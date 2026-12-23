@@ -1,6 +1,6 @@
 /*
  * The site's only script. Progressive: without it every page is complete and readable.
- *  1. The language chooser (site root) sends the visitor to /fr/ or /en/ from the browser's language.
+ *  1. The language chooser (site root) sends the visitor to /fr/, /en/ or /es/ from the browser's language.
  *  2. The example clock runs while it is on screen, with a button to stop it. Under prefers-reduced-motion it stands still.
  * No cookie, no storage, no network request.
  */
@@ -8,16 +8,17 @@
   'use strict';
 
   if (document.body.hasAttribute('data-language-chooser')) {
-    // The first of the visitor's languages that the site has (fr or en) wins; English otherwise.
+    // The first of the visitor's languages that the site has wins ("es-MX" and "es-419" are Spanish); English otherwise. The page carries
+    // one address for each language of the site: data-fr, data-en, data-es (build.mjs).
     const languages = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
     const chosen = languages
       .map(function (language) {
-        return String(language).toLowerCase().slice(0, 2);
+        return String(language).toLowerCase().split('-')[0];
       })
       .find(function (code) {
-        return code === 'fr' || code === 'en';
+        return /^[a-z]+$/.test(code) && document.body.hasAttribute('data-' + code);
       });
-    window.location.replace(document.body.getAttribute(chosen === 'fr' ? 'data-fr' : 'data-en'));
+    window.location.replace(document.body.getAttribute('data-' + (chosen || 'en')));
     return;
   }
 
